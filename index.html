@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>$MERAKI:NETWORK_NAME$</title>
+  <style type="text/css" media="screen">
+    $MERAKI:INLINE_MAIN_CSS$
+  </style>
+  <style>
+    .cgu-link {
+      color: #4a2d8f;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .cgu-content {
+      display: none;
+      background: #f7f5f2;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 16px;
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: #333;
+      max-height: 300px;
+      overflow-y: auto;
+      text-align: left;
+    }
+    .cgu-content h3 {
+      color: #4a2d8f;
+      margin: 14px 0 6px;
+      font-size: 0.88rem;
+    }
+  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+  <div id="content">
+    <div id="container">
+      <div class="header">
+        <div id="icon_cell">$MERAKI:NETWORK_LOGO_IMG_TAG$</div>
+      </div>
+      <div id="auth">
+        <div id="left_col">
+          <h1>$MERAKI:WELCOME$$MERAKI:NETWORK_NAME$</h1>
+          <p>$MERAKI:NETWORK_MESSAGE$</p>
+          <p>En vous connectant, vous acceptez les
+            <a class="cgu-link" href="javascript:void(0)"
+              onclick="var x=document.getElementById('cgu');x.style.display=x.style.display==='block'?'none':'block'">
+              conditions générales d'utilisation
+            </a>
+          </p>
+          <div class="cgu-content" id="cgu">
+
+            <p>Les présentes conditions régissent l'accès au Wi-Fi du Groupe ARCADE VYV, disponible au 59, rue de Provence – 75009 Paris. En vous connectant, vous acceptez expressément ces conditions.</p>
+
+            <h3>Chapitre 1 – Conditions d'accès</h3>
+            <p>L'Utilisateur doit disposer d'un terminal compatible et s'enregistrer avec ses informations exactes (nom, prénom, email, téléphone). L'utilisation par les mineurs est sous la responsabilité des parents.</p>
+
+            <h3>Chapitre 2 – Modalités de fourniture</h3>
+            <p>La Société ne garantit pas la disponibilité permanente, la qualité ou la vitesse du Wi-Fi. Elle se réserve le droit d'interrompre l'accès pour maintenance ou obligations légales.</p>
+
+            <h3>Chapitre 3 – Modalités d'utilisation</h3>
+            <p>L'Utilisateur s'engage à ne pas accéder à des contenus illicites, porter atteinte aux droits de tiers, télécharger illégalement ou réaliser des activités frauduleuses. Toute violation entraîne la suspension immédiate de l'accès.</p>
+
+            <h3>Chapitre 4 – Sécurité</h3>
+            <p>Internet n'est pas un réseau sécurisé. L'Utilisateur est responsable de la protection de ses données (firewall, VPN recommandés).</p>
+
+            <h3>Chapitre 5 – Protection des données</h3>
+            <p>Les données collectées (nom, prénom, téléphone, données de trafic) sont utilisées pour la fourniture du service et conservées 1 an. Contact DPO : dpo@groupe-arcade.com</p>
+
+            <h3>Chapitre 6 – Limitation de responsabilité</h3>
+            <p>La Société décline toute responsabilité pour les perturbations, dommages au terminal ou atteintes à la confidentialité des données.</p>
+
+            <h3>Chapitre 7 – Stipulations diverses</h3>
+            <p>Les présentes CGU sont régies par le droit français. Les marques et logos Arcade VYV sont la propriété exclusive de la Société.</p>
+
+          </div>
+        </div>
+        <div id="right_col">
+          <div class="login-error $MERAKI:HIDDEN_UNLESS_ERROR_MESSAGES$">
+            <p>$MERAKI:WARNING_IMAGE$$MERAKI:ERROR_MESSAGES$</p>
+          </div>
+          <div id="signin_form" class="formarea">
+            $MERAKI:MODERN_AUTH_ALREADY_HAVE_ACCOUNT_SIGN_IN_HERE_FORM$
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <h3>POWERED BY</h3>
+    $MERAKI:CISCO_MERAKI_SMALL$
+  </div>
+$MERAKI:TOGGLE_SIGN_ON_JS$
+$MERAKI:MERAKI_JS$
+</body>
+</html>
